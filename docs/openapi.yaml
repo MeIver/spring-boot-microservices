@@ -1,0 +1,18 @@
+openapi: 3.0.0
+info:
+  title: User Service API
+  version: 1.0.0
+  description: 用户管理微服务API
+paths:
+  /api/v1/users:
+    get:
+      summary: 获取用户列表
+      responses:
+        '200':
+          description: 成功
+    post:
+      summary: 创建新用户
+      # 参数描述缺失
+      responses:
+        '201':
+          description: 用户已创建
